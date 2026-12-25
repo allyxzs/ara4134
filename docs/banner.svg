@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#365314"/>
+      <stop offset="1" stop-color="#0a1f05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.92">
+    <ellipse cx="980" cy="180" rx="110" ry="62"/>
+    <circle cx="885" cy="145" r="42"/>
+    <path d="M1080 200 Q1160 230 1145 140" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M930 125 L955 85 L975 128 Z"/>
+    <path d="M985 118 L1010 78 L1030 122 Z"/>
+    <path d="M1040 125 L1065 88 L1082 130 Z"/>
+  </g>
+  <circle cx="875" cy="138" r="6" fill="#0a1f05"/>
+  <ellipse cx="862" cy="158" rx="18" ry="11" fill="#d9f99d"/>
+  <text x="70" y="135" font-family="sans-serif" font-size="58" font-weight="bold" fill="#ffffff">ARA 4134 · Guide · Pet Reptiles</text>
+  <text x="72" y="195" font-family="sans-serif" font-size="30" fill="#ecfccb">Crystal core · local-first · EN/PT/ES</text>
+</svg>
